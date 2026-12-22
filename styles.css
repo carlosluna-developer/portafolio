@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+h1, h2 {
+    color: #073f10;
+}
+
+a {
+    color: #2a076b;
+    font-weight: bold;
+}
