@@ -18,3 +18,9 @@ function agregarTarea() {
 }
 
 boton.addEventListener('click', agregarTarea);
+
+entrada.addEventListener('keydown', function(evento){
+    if (evento.key === 'Enter') {
+        agregarTarea();
+    }
+});
