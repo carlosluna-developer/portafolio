@@ -17,5 +17,5 @@ a {
 }
 
 body.oscuro { background-color: #121212; color: #eee;}
-body.oscuro h1, body.oscuro h1 { color: #7ee08a;}
+body.oscuro h1, body.oscuro h2 { color: #7ee08a;}
 body.oscuro a { color: #c9b3ff;}
